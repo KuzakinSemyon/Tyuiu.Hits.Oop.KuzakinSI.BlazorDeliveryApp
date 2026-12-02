@@ -1,0 +1,58 @@
+﻿@page "/"
+@attribute [Authorize]
+@rendermode InteractiveServer
+@inject IDataService DataService
+
+<PageTitle>Управление доставками</PageTitle>
+
+<div class="container mt-3">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Мои заказы и доставки</h2>
+    </div>
+
+    @if (orders == null)
+    {
+        <div class="alert alert-info">Загрузка заказов из базы данных...</div>
+    }
+    else if (!orders.Any())
+    {
+        <div class="alert alert-warning">Заказов пока нет.</div>
+    }
+    else
+    {
+        <div class="card-group">
+            @foreach (var order in orders)
+            {
+                <div class="card shadow-sm">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <strong>#@order.TrackingNumber</strong>
+                        <span class="badge bg-primary">@order.Status</span>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">@order.ReceiverName</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">@order.GetTypeDisplayName()</h6>
+                        <p class="card-text mb-1">
+                            <strong>Вес:</strong> @order.PackageWeight кг
+                            @if (order.IsFragile)
+                            {
+                                <span class="badge bg-warning text-dark ms-1">Хрупкое</span>
+                            }
+                        </p>
+                        <p class="card-text mb-1"><strong>Детали:</strong> @order.Details</p>
+                        <p class="card-text mb-2"><strong>Стоимость доставки:</strong> @order.CalculateTotalCost().ToString("C")</p>
+                        <small class="text-muted">Создан: @order.CreatedDate.ToString("dd.MM.yyyy HH:mm")</small>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+@code {
+    private IEnumerable<DeliveryOrder>? orders;
+
+    protected override async Task OnInitializedAsync()
+    {
+        orders = await DataService.GetAllAsync();
+    }
+}

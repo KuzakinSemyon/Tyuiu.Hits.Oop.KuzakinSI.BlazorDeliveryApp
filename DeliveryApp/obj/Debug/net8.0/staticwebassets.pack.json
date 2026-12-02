@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\EtoYa\\Desktop\\Tyuiu.Hits.Oop.KuzakinSI.BlazorDeliveryApp\\DeliveryApp\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\DeliveryApp.bundle.scp.css",
+      "PackagePath": "staticwebassets\\DeliveryApp.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\EtoYa\\Desktop\\Tyuiu.Hits.Oop.KuzakinSI.BlazorDeliveryApp\\DeliveryApp\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\EtoYa\\Desktop\\Tyuiu.Hits.Oop.KuzakinSI.BlazorDeliveryApp\\DeliveryApp\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\EtoYa\\Desktop\\Tyuiu.Hits.Oop.KuzakinSI.BlazorDeliveryApp\\DeliveryApp\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\EtoYa\\Desktop\\Tyuiu.Hits.Oop.KuzakinSI.BlazorDeliveryApp\\DeliveryApp\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DeliveryApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.DeliveryApp.props",
+      "PackagePath": "build\\DeliveryApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.DeliveryApp.props",
+      "PackagePath": "buildMultiTargeting\\DeliveryApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.DeliveryApp.props",
+      "PackagePath": "buildTransitive\\DeliveryApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
